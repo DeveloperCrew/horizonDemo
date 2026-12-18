@@ -1,0 +1,198 @@
+@font-face {
+  font-family: PortDisplay;
+  src: url("/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2_3TcuKECcrs.woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: PortDisplay;
+  src: url("/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873_3TcuKECcrs.woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: PortDisplay;
+  src: url("/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1_3TcuKECcrs.woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: PortBody;
+  src: url("/fonts/7cHpv4kjgoGqM7EPDsE46HsxnA.woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: PortBody;
+  src: url("/fonts/7cHqv4kjgoGqM7E30-8c5VAtlT47dw.woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+.hero {
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  padding: 188px 4% 40px;
+  color: #eeeae4;
+  font: 600 16px/1.5 PortBody, sans-serif;
+  background:
+    linear-gradient(180deg, #080808c9, transparent 49%, #060606f5),
+    linear-gradient(90deg, #0007, transparent 78%),
+    #171717 url("/media/freight-port.jpg") center / cover;
+}
+.hero, .hero * { box-sizing: border-box; }
+.inner {
+  width: min(100%, 1200px);
+  margin: auto auto 0;
+  position: relative;
+  isolation: isolate;
+}
+.inner::before {
+  content: "";
+  position: absolute;
+  inset: -100vh 0 -40px 25%;
+  z-index: -1;
+  background: repeating-linear-gradient(90deg, #fff2 0 1px, transparent 1px calc(100% / 3));
+}
+.meta, .panel label, .panel div > span, .row input {
+  font: bold 13px/1.4 "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.meta { display: flex; justify-content: space-between; color: #eeeae4cc; }
+.meta > span:first-child::before, .live::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 10px;
+  background: var(--token-nvKwwdgVb, #ff5b1a);
+}
+.hero h1 {
+  margin: 36px 0;
+  font: 700 clamp(48px, 9.4vw, 126px)/.92 PortDisplay, Impact, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -.02em;
+}
+.lead {
+  max-width: 555px;
+  margin: 0 0 36px;
+  font-size: 20px;
+  color: #d2d0cb;
+}
+.panel {
+  border: 1px solid #ffffff26;
+  display: grid;
+  grid-template-columns: 46fr 30fr 24fr;
+  background: #080808ed;
+  backdrop-filter: blur(10px);
+}
+.panel > * { padding: 23px; min-width: 0; }
+.panel > div { border-left: 1px solid #ffffff26; }
+.panel label, .panel div > span { display: block; color: var(--token-nvKwwdgVb, #ff5b1a); margin-bottom: 13px; }
+.row { display: flex; gap: 10px; align-items: center; }
+.row input {
+  min-width: 0;
+  flex: 1;
+  background: #ffffff10 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' stroke='%23aaa' fill='none'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='M14 14l4 4'/%3E%3C/svg%3E") 14px center no-repeat;
+  padding: 0 10px 0 44px;
+  height: 52px;
+  border: 1px solid #ffffff24;
+  color: white;
+}
+.row input::placeholder { color: #aaa; }
+.panel button, .panel a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 21px;
+  height: 49px;
+  border-radius: 2px;
+  background: var(--token-nvKwwdgVb, #ff5b1a);
+  color: #171717;
+  border: 0;
+  cursor: pointer;
+  text-transform: uppercase;
+  text-decoration: none;
+  font: 600 17px PortDisplay, sans-serif;
+}
+.panel a { background: transparent; border: 1px solid #fff6; color: inherit; }
+.panel a::after, .panel button::after { content: "↗"; font: 16px Arial; }
+.panel a:hover, .panel button:hover { background: white; color: #111; }
+.panel p { margin: 0 0 14px; }
+.live::before { border-radius: 50%; }
+.panel strong { display: block; font: 600 32px/1 PortDisplay, sans-serif; margin-bottom: 8px; }
+.panel small { color: #bbb; font: 400 14px PortBody, sans-serif; }
+@media (max-width: 1080px) {
+  .panel { grid-template-columns: 3fr 2fr; }
+  .panel form { grid-column: 1/-1; border-bottom: 1px solid #fff2; }
+  .panel > div:first-of-type { border: 0; }
+}
+@media (max-width: 720px) {
+  .hero { padding: 150px 5% 28px; background-position: 65% center; }
+  .meta { font-size: 10px; }
+  .meta > span:last-child { display: none; }
+  .hero h1 { font-size: 11.6vw; margin: 26px 0; }
+  .lead { font-size: 17px; margin-bottom: 26px; }
+  .panel { grid-template-columns: 1fr; }
+  .panel > * { padding: 18px; }
+  .panel > div:last-child { border: 0; border-top: 1px solid #fff2; }
+  .row { flex-direction: column; align-items: stretch; }
+  .row input { flex: auto; font-size: 16px; }
+  .row input::placeholder { font-size: 11px; }
+}
+
+.ticker {
+  width: 100%;
+  overflow: hidden;
+  background: #181818;
+  border-bottom: 1px solid #ffffff26;
+  color: #bbb;
+  font: bold 13px/1.4 "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.track, .track ul, .track li {
+  display: flex;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+}
+.track ul { min-width: 100vw; }
+.track li {
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 18px 32px;
+  border-right: 1px solid #ffffff26;
+}
+.track b { color: #eeeae4; }
+.track b::before {
+  content: "";
+  display: inline-block;
+  margin-right: 12px;
+  width: 7px;
+  height: 7px;
+  background: var(--token-nvKwwdgVb, #ff5b1a);
+  border-radius: 50%;
+}
+.track li:nth-child(odd) span:last-child { color: var(--token-nvKwwdgVb, #ff5b1a); }
+@keyframes travel {
+  to { transform: translateX(-50%); }
+}
+@keyframes pulse {
+  50% { opacity: .35; transform: scale(1.4); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .track { animation: travel 65s linear infinite; }
+  .ticker:hover .track, .ticker:focus-within .track { animation-play-state: paused; }
+  .live::before { animation: pulse 1.8s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker { overflow-x: auto; }
+  .track ul[aria-hidden="true"] { display: none; }
+}
+
+.track a { color: inherit; text-decoration: none; }
+.track a:hover, .track a:focus-visible { text-decoration: underline; }

@@ -1,0 +1,158 @@
+{
+  "/about": {
+    "title": "About us — Horizon Cargo Mangalore",
+    "description": "Horizon Cargo started in Mangalore, India, in 2009 with two trucks and one phone line. Today six hubs and a dispatch desk that never closes plan freight for 600 shippers.",
+    "file": "about",
+    "css": "about"
+  },
+  "/journal": {
+    "title": "Journal — Notes from the dispatch desk | Horizon Cargo Mangalore",
+    "description": "Practical notes from our freight planners on peak season, FTL or LTL, customs paperwork, cold chain and choosing a freight partner. New notes every month.",
+    "file": "journal",
+    "css": "journal"
+  },
+  "/journal/cold-chain-basics-for-food-brands": {
+    "title": "Cold chain basics for food brands — Horizon Cargo Mangalore Journal",
+    "description": "A refrigerated truck keeps cold products cold. It doesn’t make warm products cold. Five habits that protect your shipments.",
+    "file": "journal__cold-chain-basics-for-food-brands",
+    "css": "journal-detail"
+  },
+  "/journal/five-questions-to-ask-a-freight-partner": {
+    "title": "Five questions to ask a freight partner — Horizon Cargo Mangalore Journal",
+    "description": "Price is the easy part to compare. These questions show you what happens when something goes wrong.",
+    "file": "journal__five-questions-to-ask-a-freight-partner",
+    "css": "journal-detail"
+  },
+  "/journal/ftl-or-ltl-which-one-fits-your-load": {
+    "title": "FTL or LTL: which one fits your load — Horizon Cargo Mangalore Journal",
+    "description": "A full truck is not always the cheaper option. Here is how we decide between full and part loads.",
+    "file": "journal__ftl-or-ltl-which-one-fits-your-load",
+    "css": "journal-detail"
+  },
+  "/journal/getting-customs-paperwork-ready-before-it-reaches-the-border": {
+    "title": "Getting customs paperwork ready before it reaches the border — Horizon Cargo Mangalore Journal",
+    "description": "Most customs delays start with a document, not with the goods. A short checklist for importers and exporters.",
+    "file": "journal__getting-customs-paperwork-ready-before-it-reaches-the-border",
+    "css": "journal-detail"
+  },
+  "/journal/how-to-prepare-freight-for-peak-season": {
+    "title": "How to prepare freight for peak season — Horizon Cargo Mangalore Journal",
+    "description": "Book capacity in September, plan by the week, and decide where returns go before the first one arrives.",
+    "file": "journal__how-to-prepare-freight-for-peak-season",
+    "css": "journal-detail"
+  },
+  "/journal/inside-our-mangalore-cross-dock": {
+    "title": "Inside our Mangalore cross-dock — Horizon Cargo Journal",
+    "description": "Forty-two doors, one night shift and a lot of scanning. What happens to your pallets between 22:00 and 06:00.",
+    "file": "journal__inside-our-mangalore-cross-dock",
+    "css": "journal-detail"
+  },
+  "/privacy": {
+    "title": "Privacy notice — Horizon Cargo Mangalore",
+    "description": "Who holds your data, what Horizon Cargo collects, what it is used for, how long it is kept and how to see or delete it. Five plain answers.",
+    "file": "privacy",
+    "css": "privacy"
+  },
+  "/quote": {
+    "title": "Get a freight quote — Horizon Cargo Mangalore",
+    "description": "Send the route, the load and an email address. One planner checks the lane and replies with a price you can book within one working day.",
+    "file": "quote",
+    "css": "quote"
+  },
+  "/services": {
+    "title": "Freight services — Horizon Cargo Mangalore",
+    "description": "Road, ocean and air freight, cold chain, warehousing, customs, cross-dock and last mile from Mangalore. Each service has a named planner and transit times in writing.",
+    "file": "services",
+    "css": "services"
+  },
+  "/services/air-freight": {
+    "title": "Air Freight from Mangalore — Horizon Cargo",
+    "description": "Time-critical cargo on scheduled flights, 1 to 3 days door to door. Planned by Ananya Nair, air freight planner at Horizon Cargo.",
+    "file": "services__air-freight",
+    "css": "services-detail"
+  },
+  "/services/cold-chain": {
+    "title": "Cold Chain from Mangalore — Horizon Cargo",
+    "description": "Chilled and frozen loads with the temperature logged every minute, 2 to 5 days. Planned by Arjun Shetty, cold chain coordinator.",
+    "file": "services__cold-chain",
+    "css": "services-detail"
+  },
+  "/services/cross-dock": {
+    "title": "Cross-dock from Mangalore — Horizon Cargo",
+    "description": "Unload, sort and reload in under 24 hours at our Mangalore cross-dock. Supervised by Aditya Kulkarni and the night shift.",
+    "file": "services__cross-dock",
+    "css": "services-detail"
+  },
+  "/services/customs-brokerage": {
+    "title": "Customs Brokerage from Mangalore — Horizon Cargo",
+    "description": "Import, export and transit documents filed for you the same day. Handled by Vikram Pai, licensed customs broker.",
+    "file": "services__customs-brokerage",
+    "css": "services-detail"
+  },
+  "/services/last-mile": {
+    "title": "Last Mile from Mangalore — Horizon Cargo",
+    "description": "Van delivery to stores and homes with booked slots, next working day. Planned by Neha Sharma, last-mile planner.",
+    "file": "services__last-mile",
+    "css": "services-detail"
+  },
+  "/services/ocean-freight": {
+    "title": "Ocean Freight from Mangalore — Horizon Cargo",
+    "description": "FCL and LCL from every major port, 18 to 35 days port to port. Planned by Ravi Menon, who leads our ocean desk in Mangalore.",
+    "file": "services__ocean-freight",
+    "css": "services-detail"
+  },
+  "/services/road-freight": {
+    "title": "Road Freight from Mangalore — Horizon Cargo",
+    "description": "Full and part loads across 42 countries, 1 to 5 days in India. Planned by Priya Rao, road planner for Karnataka and Kerala.",
+    "file": "services__road-freight",
+    "css": "services-detail"
+  },
+  "/services/warehousing": {
+    "title": "Warehousing from Mangalore — Horizon Cargo",
+    "description": "120,000 m² of bonded, ambient and cold space with same-day put-away. Run by Kavya Bhat, warehouse manager in Mangalore.",
+    "file": "services__warehousing",
+    "css": "services-detail"
+  },
+  "/track": {
+    "title": "Track a shipment — Horizon Cargo Mangalore",
+    "description": "Enter your HC tracking number to see where your load is, the expected delivery date and the latest scan. Dispatch answers around the clock if something looks off.",
+    "file": "track",
+    "css": "track"
+  },
+  "/track/hc-2611-0309": {
+    "title": "Shipment HC-2611-0309 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0309",
+    "css": "track-detail"
+  },
+  "/track/hc-2611-0326": {
+    "title": "Shipment HC-2611-0326 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0326",
+    "css": "track-detail-9"
+  },
+  "/track/hc-2611-0341": {
+    "title": "Shipment HC-2611-0341 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0341",
+    "css": "track-detail-10"
+  },
+  "/track/hc-2611-0352": {
+    "title": "Shipment HC-2611-0352 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0352",
+    "css": "track-detail-11"
+  },
+  "/track/hc-2611-0388": {
+    "title": "Shipment HC-2611-0388 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0388",
+    "css": "track-detail-12"
+  },
+  "/track/hc-2611-0417": {
+    "title": "Shipment HC-2611-0417 — Horizon Cargo Mangalore tracking",
+    "description": "Live status, ETA and proof of delivery for one Horizon Cargo shipment.",
+    "file": "track__hc-2611-0417",
+    "css": "track-detail-13"
+  }
+}
